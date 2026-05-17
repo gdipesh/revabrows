@@ -3,30 +3,32 @@
   "middleware": {
     "/": {
       "files": [
-        "server/edge-runtime-webpack.js",
-        "server/middleware.js"
+        "server/edge/chunks/0jmg_next_dist_esm_build_templates_edge-wrapper_09sy.7r.js",
+        "server/edge/chunks/[root-of-the-server]__0060m3d._.js",
+        "server/edge/chunks/0~dn_next_dist_esm_build_templates_edge-wrapper_0cjlzt1.js"
       ],
       "name": "middleware",
       "page": "/",
+      "entrypoint": "server/edge/chunks/0~dn_next_dist_esm_build_templates_edge-wrapper_0cjlzt1.js",
       "matchers": [
         {
-          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!_next\\/static|_next\\/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*))(\\.json)?[\\/#\\?]?$",
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!_next\\/static|_next\\/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*))(\\.json|\\.rsc|\\.segments\\/.+\\.segment\\.rsc)?[\\/#\\?]?$",
           "originalSource": "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)"
         }
       ],
       "wasm": [],
       "assets": [],
       "env": {
-        "__NEXT_BUILD_ID": "cn7msun8EAPOrRdvYK_fi",
+        "__NEXT_BUILD_ID": "AyF1M-uzXuRz_5DlvObe3",
         "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "U9RkLl+z1gy62jMKjf5fAhMp6AN68VmepbUvTSCYOX0=",
-        "__NEXT_PREVIEW_MODE_ID": "0f4fdd70747d3875e836d7dbafc06c38",
-        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "e67d93f28d5e2e6021e4c3dc4a68d065183223bcf799bc639971c56da3a88905",
-        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "d9796892f55b0f11b398a649cbaf4924caf4d45d22e8f1107f8f59856d9399e7"
+        "__NEXT_PREVIEW_MODE_ID": "d81e9cf31d70bb6790e87cc8e6a54ae1",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "23a078e9ce163f860ed7a7e4df4496ea541b394a5d8fcc9b12ccde827752cc40",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "8e156d94a7e16c6c0733d1ede6b5eec0b3ac92428c7b69c1c8909ea863b7b655"
       }
     }
   },
-  "functions": {},
   "sortedMiddleware": [
     "/"
-  ]
+  ],
+  "functions": {}
 }

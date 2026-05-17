@@ -1,1 +1,48 @@
-{"node":{"00d41b40793501cb8072d7f37ee56ac0752beca940":{"workers":{"app/authenticate/page":{"moduleId":"5134","async":false},"app/dashboard/page":{"moduleId":"7184","async":false},"app/dashboard/settings/page":{"moduleId":"7184","async":false},"app/dashboard/appointments/page":{"moduleId":"7184","async":false}},"layer":{"app/authenticate/page":"rsc","app/dashboard/page":"action-browser","app/dashboard/settings/page":"action-browser","app/dashboard/appointments/page":"action-browser"}},"4071224e3cdf47320b5118a26c87d8425573755ad3":{"workers":{"app/authenticate/page":{"moduleId":"5134","async":false},"app/dashboard/page":{"moduleId":"7184","async":false},"app/dashboard/settings/page":{"moduleId":"7184","async":false},"app/dashboard/appointments/page":{"moduleId":"7184","async":false}},"layer":{"app/authenticate/page":"rsc","app/dashboard/page":"action-browser","app/dashboard/settings/page":"action-browser","app/dashboard/appointments/page":"action-browser"}}},"edge":{},"encryptionKey":"U9RkLl+z1gy62jMKjf5fAhMp6AN68VmepbUvTSCYOX0="}
+{
+  "node": {
+    "008c197a7ebc6e4b0489eefe388123d08a962768be": {
+      "workers": {
+        "app/authenticate/page": {
+          "moduleId": 37624,
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "Downloads/brow-studio/lib/auth-actions.ts"
+        },
+        "app/dashboard/appointments/page": {
+          "moduleId": 45769,
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "Downloads/brow-studio/lib/auth-actions.ts"
+        },
+        "app/dashboard/page": {
+          "moduleId": 5420,
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "Downloads/brow-studio/lib/auth-actions.ts"
+        },
+        "app/dashboard/settings/page": {
+          "moduleId": 82868,
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "Downloads/brow-studio/lib/auth-actions.ts"
+        }
+      },
+      "filename": "Downloads/brow-studio/lib/auth-actions.ts",
+      "exportedName": "signOut"
+    },
+    "4075a8183b92277af361d96352c9062756a85a288c": {
+      "workers": {
+        "app/authenticate/page": {
+          "moduleId": 37624,
+          "async": false,
+          "exportedName": "signIn",
+          "filename": "Downloads/brow-studio/lib/auth-actions.ts"
+        }
+      },
+      "filename": "Downloads/brow-studio/lib/auth-actions.ts",
+      "exportedName": "signIn"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "U9RkLl+z1gy62jMKjf5fAhMp6AN68VmepbUvTSCYOX0="
+}
