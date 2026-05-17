@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/appointments/[id]/route": "app/api/appointments/[id]/route.js",
+  "/api/appointments/route": "app/api/appointments/route.js",
+  "/api/services/route": "app/api/services/route.js",
+  "/api/settings/blocked-dates/route": "app/api/settings/blocked-dates/route.js",
+  "/api/settings/hours/route": "app/api/settings/hours/route.js",
+  "/api/settings/info/route": "app/api/settings/info/route.js",
+  "/api/settings/services/route": "app/api/settings/services/route.js",
+  "/api/test-email/route": "app/api/test-email/route.js",
+  "/auth/callback/route": "app/auth/callback/route.js",
+  "/business/route": "app/business/route.js",
+  "/page": "app/page.js",
+  "/authenticate/page": "app/authenticate/page.js",
+  "/book/page": "app/book/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/settings/page": "app/dashboard/settings/page.js",
+  "/dashboard/appointments/page": "app/dashboard/appointments/page.js"
+}
